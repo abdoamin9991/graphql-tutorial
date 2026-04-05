@@ -1,5 +1,6 @@
 class ApplicationController < ActionController::API
   before_action :authenticate!
+
   def current_user
     @current_user ||= begin
                         token = request.headers["Authorization"]&.split(" ")&.last
