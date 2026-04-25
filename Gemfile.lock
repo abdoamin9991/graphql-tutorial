@@ -119,7 +119,7 @@ GEM
       raabro (~> 1.4)
     globalid (1.3.0)
       activesupport (>= 6.1)
-    graphql (2.5.23)
+    graphql (2.6.0)
       base64
       fiber-storage
       logger
@@ -368,7 +368,7 @@ DEPENDENCIES
   bundler-audit
   debug
   dotenv-rails (~> 3.2)
-  graphql (~> 2.5)
+  graphql (~> 2.6)
   httparty (~> 0.24.2)
   image_processing (~> 1.2)
   jwt (~> 3.1)
