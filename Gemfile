@@ -51,7 +51,7 @@ end
 
 gem "graphql", "~> 2.5"
 
-gem "jwt", "~> 3.1"
+gem "jwt", "~> 3.2"
 
 gem "httparty", "~> 0.24.2"
 

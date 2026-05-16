@@ -139,7 +139,7 @@ GEM
       rdoc (>= 4.0.0)
       reline (>= 0.4.2)
     json (2.19.3)
-    jwt (3.1.2)
+    jwt (3.2.0)
       base64
     kamal (2.11.0)
       activesupport (>= 7.0)
@@ -371,7 +371,7 @@ DEPENDENCIES
   graphql (~> 2.5)
   httparty (~> 0.24.2)
   image_processing (~> 1.2)
-  jwt (~> 3.1)
+  jwt (~> 3.2)
   kamal
   puma (>= 5.0)
   rails (~> 8.1.3)
